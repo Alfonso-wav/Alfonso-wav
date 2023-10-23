@@ -1,9 +1,5 @@
-
-- 👋 Hi, I’m @Alfonso-wav, im from Spain and live in Madrid.
-- 👀 I’m interested in Artificial Intelligence and programming in application to Audio-plugins.
-- 🌱 I’m currently learning Data Science and Machine Learning.
-- 💞️ I’m looking to collaborate on any place where I can kickstar my programming carrer! I really like Audio softwares, Videogames and Logistics. 
-- 📫 How to reach me: alfonso-wav
+                  A U D I O | G E E K    
+...  data science           &        machine learning  ...
 
 ![banner git](https://github.com/Alfonso-wav/Alfonso-wav/assets/138866994/5588b031-d0ec-4dd2-b506-aac3a6d0d9f8)
 
