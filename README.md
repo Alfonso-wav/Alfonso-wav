@@ -1,10 +1,50 @@
 # Alfonso Massaguer
 
-Datero en Madrid. Saco datos de donde estén (APIs, webs, datasets académicos), los meto en una base
-de datos y les pongo encima una interfaz que se entienda. Últimamente, sobre todo, herramientas
-para aprender cosas: mitología, ruso, dibujo, ganchillo.
+Datero en Madrid. Saco datos de donde estén (APIs, webs, registros de un servidor, datasets
+académicos), los meto en una base de datos y les pongo encima una interfaz que se entienda. A ratos,
+también hago un videojuego.
 
-## Periégesis — el mito griego, lugar por lugar
+## Panel de tráfico: quién entra en tu web, sin espiar a nadie
+
+[![Panel de tráfico con los visitantes de datardos.com en un mapamundi](assets/panel-trafico.png)](https://github.com/Alfonso-wav/panel-trafico)
+
+Un panel en tiempo real que solo lee los registros que tu servidor ya escribe (Caddy, nginx o Apache).
+No añade ni una línea de JavaScript a tus páginas y la geolocalización se hace en tu propio disco.
+
+- Visitantes, sesiones, rutas, países y operadores, con un mapamundi en vivo.
+- Separa personas, bots y escáneres. Si alguien pide rutas trampa como `.env` o `wp-login.php`, puede
+  acabar en una lista negra y recibir un 403.
+- Una sola dependencia, un contenedor de unos 60 MB y sin base de datos.
+
+Es el que uso en [datardos.com](https://datardos.com); la captura es de su tráfico real.
+
+[Código e instalación](https://github.com/Alfonso-wav/panel-trafico) · Python, JavaScript, Docker · MIT
+
+## Mapardo: unas 130 fuentes públicas en un mapa
+
+[![Mapardo con la población de las regiones europeas](assets/mapardo.png)](https://mapa.datardos.com)
+
+Economía, población, clima, tráfico, vivienda, elecciones… Cada fuente viene en su formato y con sus
+códigos; aquí todas se cruzan por territorio y fecha, desde el país hasta la sección censal. Se elige
+una capa, se colorea el mapa y cada sitio tiene su ficha.
+
+El código está abierto, con las ingestas, el modelo de datos y el catálogo de fuentes con sus licencias.
+
+[Abrir el mapa](https://mapa.datardos.com) · [Código y fuentes](https://github.com/Alfonso-wav/mapardo-abierto) · Python, PostgreSQL, ClickHouse, Prefect
+
+## El Cuarto de Abajo: un buscaminas a oscuras
+
+[![Tento, un topo cojo, en el estudio de la casa a la luz de una lámpara](assets/cuarto-de-abajo.jpg)](https://github.com/Alfonso-wav/games)
+
+Buscaminas en 3D y en tercera persona. Eres Tento, un topo cojo que paga su deuda despejando a golpe de
+vara el suelo minado del sótano de una casa de apuestas. Está en desarrollo; las imágenes son de un paseo
+por la casa renderizado con trazado de rayos.
+
+[![Tento aparece en la puerta de la casa](assets/cuarto-de-abajo-puerta.jpg)](https://github.com/Alfonso-wav/games)
+
+[Código, arte y diseño](https://github.com/Alfonso-wav/games) · Godot 4.8, Blender, GIMP
+
+## Periégesis: el mito griego, lugar por lugar
 
 [![Mapa de Periégesis en la generación de la Guerra de Troya](assets/greek_myth_map.png)](https://alfonso-wav.github.io/greek_myth_map/)
 
@@ -50,6 +90,16 @@ amigurumi, con contador de filas y un tema pantano.
 
 ## Más proyectos
 
+- **[Gears](https://alfonso-wav.github.io/gears/)** — Un ordenador desmontado pieza a pieza en 3D, desde
+  la caja hasta el cristal de silicio. [Código](https://github.com/Alfonso-wav/gears).
+- **[Megatabla 29N](https://alfonso-wav.github.io/megatabla-29n/)** — Qué propone cada partido, materia por
+  materia, con enlace a la página del programa oficial. [Código](https://github.com/Alfonso-wav/megatabla-29n).
+- **[Cryptopo](https://github.com/Alfonso-wav/newchord)** — Voz, cámara y pantalla compartida entre
+  navegadores, P2P y con cifrado de extremo a extremo. Go y WebRTC.
+- **[k0ver](https://github.com/Alfonso-wav/k0ver)** — Cliente de escritorio para YouTube Music con
+  visualizador. Electron.
+- **[Compra](https://github.com/Alfonso-wav/compra)** — Menú semanal, lista de la compra y despensa, con
+  una extensión que llena el carro de Mercadona.
 - **[Otis](https://github.com/Alfonso-wav/otis)** — Pokédex, constructor de equipos y simulador de
   combates con cálculo de daño real. Go + TypeScript, escritorio y Android.
 - **[Audio visualizer](https://github.com/Alfonso-wav/audio_viz2)** — Visualizadores de audio a
@@ -61,8 +111,8 @@ amigurumi, con contador de filas y un tema pantano.
 
 ## Con qué trabajo
 
-Python, SQL (SQLite, PostgreSQL), pandas, scikit-learn, Playwright, Go, TypeScript y JavaScript sin
-framework cuando basta. Me tiran el audio, los videojuegos y los datos medioambientales: si tienes
+Python, SQL (PostgreSQL, ClickHouse, SQLite), Prefect, Docker, pandas, scikit-learn, Playwright, Go,
+TypeScript y JavaScript sin framework cuando basta. Godot y Blender para el juego. Me tiran el audio, los videojuegos y los datos medioambientales: si tienes
 un proyecto donde los datos se cruzan con alguno de esos mundos, escríbeme.
 
 [LinkedIn](https://www.linkedin.com/in/alfonso-massaguer) · [X @alfonso_wav](https://x.com/alfonso_wav) · 🐊
