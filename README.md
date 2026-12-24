@@ -20,15 +20,15 @@ Es el que uso en [datardos.com](https://datardos.com); la captura es de su tráf
 
 [Código e instalación](https://github.com/Alfonso-wav/panel-trafico) · Python, JavaScript, Docker · MIT
 
-## Mapardo: unas 130 fuentes públicas en un mapa
+## Mapardo: datos públicos de todo el mundo en un mapa
 
-[![Mapardo con la población de las regiones europeas](assets/mapardo.png)](https://mapa.datardos.com)
+[![Mapardo con la población de las regiones de todo el mundo en un globo](assets/mapardo.jpg)](https://mapa.datardos.com)
 
-Economía, población, clima, tráfico, vivienda, elecciones… Cada fuente viene en su formato y con sus
-códigos; aquí todas se cruzan por territorio y fecha, desde el país hasta la sección censal. Se elige
-una capa, se colorea el mapa y cada sitio tiene su ficha.
+130 fuentes que nacen separadas, cada una con su formato y sus códigos, cruzadas por territorio y fecha:
+población, renta, paro, vivienda, elecciones, clima, tráfico, precios… Un globo con 234 países y
+territorios y más de 170.000 municipios, y en España, hasta la sección censal.
 
-El código está abierto, con las ingestas, el modelo de datos y el catálogo de fuentes con sus licencias.
+También tiene un teletexto que redacta titulares a partir de los propios datos y se renueva cada día.
 
 [Abrir el mapa](https://mapa.datardos.com) · [Código y fuentes](https://github.com/Alfonso-wav/mapardo-abierto) · Python, PostgreSQL, ClickHouse, Prefect
 
