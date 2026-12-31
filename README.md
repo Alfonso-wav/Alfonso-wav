@@ -33,13 +33,11 @@ partes que todavía no están en el repositorio público:
 
 ## Mapardo: datos públicos de todo el mundo en un mapa
 
-[![Densidad de población de los municipios de todo el mundo en el globo de Mapardo](assets/mapardo-densidad.jpg)](https://mapa.datardos.com)
+[![Densidad de población por municipios, en ámbar, mezclada con el satélite en el globo de Mapardo](assets/mapardo-ambar.jpg)](https://mapa.datardos.com)
 
 130 fuentes que nacen separadas, cada una con su formato y sus códigos, cruzadas por territorio y fecha:
 población, renta, paro, vivienda, elecciones, clima, calidad del aire, tráfico, precios… Un globo con 234
 países y territorios y más de 170.000 municipios, y en España, hasta la sección censal.
-
-[![El globo de Mapardo con el satélite y el relieve sombreado](assets/mapardo-satelite.jpg)](https://mapa.datardos.com)
 
 - **Fondo**: satélite, relieve, ríos, lagos y montañas de todo el mundo. En varios países, al acercarse,
   se ven las calles. Las fronteras se pueden quitar.
