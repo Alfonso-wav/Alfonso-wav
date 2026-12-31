@@ -4,33 +4,51 @@ Datero en Madrid. Saco datos de donde estén (APIs, webs, registros de un servid
 académicos), los meto en una base de datos y les pongo encima una interfaz que se entienda. A ratos,
 también hago un videojuego.
 
-## Panel de tráfico: quién entra en tu web, sin espiar a nadie
+## Panel de tráfico: quién entra en tu web, según tu propio servidor
 
-[![Panel de tráfico con los visitantes de datardos.com en un mapamundi](assets/panel-trafico.png)](https://github.com/Alfonso-wav/panel-trafico)
+[![Panel de tráfico con una semana de visitantes de datardos.com en un mapamundi](assets/panel-trafico.png)](https://github.com/Alfonso-wav/panel-trafico)
 
-Un panel en tiempo real que solo lee los registros que tu servidor ya escribe (Caddy, nginx o Apache).
-No añade ni una línea de JavaScript a tus páginas y la geolocalización se hace en tu propio disco.
+Un panel en tiempo real que lee los registros que tu servidor ya escribe (Caddy, nginx o Apache). No añade
+JavaScript a tus páginas y la geolocalización se hace en tu propio disco.
 
 - Visitantes, sesiones, rutas, países y operadores, con un mapamundi en vivo.
 - Separa personas, bots y escáneres. Si alguien pide rutas trampa como `.env` o `wp-login.php`, puede
   acabar en una lista negra y recibir un 403.
+- CPU, memoria, disco y red de la máquina.
 - Una sola dependencia, un contenedor de unos 60 MB y sin base de datos.
-
-Es el que uso en [datardos.com](https://datardos.com); la captura es de su tráfico real.
 
 [Código e instalación](https://github.com/Alfonso-wav/panel-trafico) · Python, JavaScript, Docker · MIT
 
+### La versión que uso en datardos.com
+
+[![Pestaña de marketing: sesiones por producto, embudo y canales](assets/panel-marketing.png)](assets/panel-marketing.png)
+
+Las capturas son de mi instalación, con tráfico real. Ha crecido a partir del mismo panel y tiene tres
+partes que todavía no están en el repositorio público:
+
+- **Marketing**: embudos, canales, recorridos y retención, con una baliza propia en las páginas.
+- **Servidores**: el estado de cada máquina y un esquema que se ilumina con lo que hace cada pieza en el
+  último minuto. Avisa si aparece o desaparece algo que no estaba previsto.
+- **Fuentes**: qué ingestas de datos van bien y cuáles han fallado.
+
 ## Mapardo: datos públicos de todo el mundo en un mapa
 
-[![Mapardo con la población de las regiones de todo el mundo en un globo](assets/mapardo.jpg)](https://mapa.datardos.com)
+[![Densidad de población de los municipios de todo el mundo en el globo de Mapardo](assets/mapardo.jpg)](https://mapa.datardos.com)
 
 130 fuentes que nacen separadas, cada una con su formato y sus códigos, cruzadas por territorio y fecha:
-población, renta, paro, vivienda, elecciones, clima, tráfico, precios… Un globo con 234 países y
-territorios y más de 170.000 municipios, y en España, hasta la sección censal.
+población, renta, paro, vivienda, elecciones, clima, calidad del aire, tráfico, precios… Un globo con 234
+países y territorios y más de 170.000 municipios, y en España, hasta la sección censal.
 
-También tiene un teletexto que redacta titulares a partir de los propios datos y se renueva cada día.
+[![El globo de Mapardo con satélite, relieve y ríos](assets/mapardo-relieve.jpg)](https://mapa.datardos.com)
 
-[Abrir el mapa](https://mapa.datardos.com) · [Código y fuentes](https://github.com/Alfonso-wav/mapardo-abierto) · Python, PostgreSQL, ClickHouse, Prefect
+- **Fondo**: satélite, relieve, ríos, lagos y montañas de todo el mundo. En varios países, al acercarse,
+  se ven las calles. Las fronteras se pueden quitar.
+- **Teletexto**: titulares redactados con plantillas a partir de los propios datos, cada uno con su lugar.
+  Se renueva cada día.
+- **[Laboratorio](https://datardos.com/laboratorio/)**: qué medidas se mueven juntas y cuánto puede ser
+  casualidad.
+
+[Abrir el mapa](https://mapa.datardos.com) · [Código y fuentes](https://github.com/Alfonso-wav/mapardo-abierto) · Python, PostgreSQL, ClickHouse, Prefect, WebGL
 
 ## El Cuarto de Abajo: un buscaminas a oscuras
 
