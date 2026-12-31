@@ -34,7 +34,7 @@ que todavía no están en el repositorio público:
 
 ## Mapardo: datos públicos de todo el mundo en un mapa
 
-[![Densidad de población por municipios, en ámbar, mezclada con el satélite en el globo de Mapardo](assets/mapardo-ambar.jpg)](https://mapa.datardos.com)
+[![Densidad de población por municipios, en ámbar, mezclada con el satélite en el globo de Mapardo](assets/mapardo-ambar.jpg)](https://datardos.com/mapa/)
 
 130 fuentes que nacen separadas, cada una con su formato y sus códigos, cruzadas por territorio y fecha:
 población, renta, paro, vivienda, elecciones, clima, calidad del aire, tráfico, precios… Un globo con 234
@@ -47,7 +47,7 @@ países y territorios y más de 170.000 municipios, y en España, hasta la secci
 - **[Laboratorio](https://datardos.com/laboratorio/)**: qué medidas se mueven juntas y cuánto puede ser
   casualidad.
 
-[Abrir el mapa](https://mapa.datardos.com) · [Código y fuentes](https://github.com/Alfonso-wav/mapardo-abierto) · Python, PostgreSQL, ClickHouse, Prefect, WebGL
+[Abrir el mapa](https://datardos.com/mapa/) · [Código y fuentes](https://github.com/Alfonso-wav/mapardo-abierto) · Python, PostgreSQL, ClickHouse, Prefect, WebGL
 
 ## El Cuarto de Abajo: un buscaminas a oscuras
 
