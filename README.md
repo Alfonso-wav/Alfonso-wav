@@ -6,7 +6,7 @@ también hago un videojuego.
 
 ## Panel de tráfico: quién entra en tu web, según tu propio servidor
 
-[![Panel de tráfico con una semana de visitantes de datardos.com en un mapamundi](assets/panel-trafico.png)](https://github.com/Alfonso-wav/panel-trafico)
+[![Panel de tráfico con un mes de visitantes de datardos.com en un mapamundi](assets/panel-trafico-30d.png)](https://github.com/Alfonso-wav/panel-trafico)
 
 Un panel en tiempo real que lee los registros que tu servidor ya escribe (Caddy, nginx o Apache). No añade
 JavaScript a tus páginas y la geolocalización se hace en tu propio disco.
@@ -33,13 +33,13 @@ partes que todavía no están en el repositorio público:
 
 ## Mapardo: datos públicos de todo el mundo en un mapa
 
-[![Densidad de población de los municipios de todo el mundo en el globo de Mapardo](assets/mapardo.jpg)](https://mapa.datardos.com)
+[![Densidad de población de los municipios de todo el mundo en el globo de Mapardo](assets/mapardo-densidad.jpg)](https://mapa.datardos.com)
 
 130 fuentes que nacen separadas, cada una con su formato y sus códigos, cruzadas por territorio y fecha:
 población, renta, paro, vivienda, elecciones, clima, calidad del aire, tráfico, precios… Un globo con 234
 países y territorios y más de 170.000 municipios, y en España, hasta la sección censal.
 
-[![El globo de Mapardo con satélite, relieve y ríos](assets/mapardo-relieve.jpg)](https://mapa.datardos.com)
+[![El globo de Mapardo con el satélite y el relieve sombreado](assets/mapardo-satelite.jpg)](https://mapa.datardos.com)
 
 - **Fondo**: satélite, relieve, ríos, lagos y montañas de todo el mundo. En varios países, al acercarse,
   se ven las calles. Las fronteras se pueden quitar.
