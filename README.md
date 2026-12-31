@@ -52,15 +52,15 @@ census tract.
 
 ## El Cuarto de Abajo (The Room Below): minesweeper in the dark
 
-[![Tento, a mole with a limp, in the study of the house by lamplight](assets/cuarto-de-abajo.jpg)](https://github.com/Alfonso-wav/games)
+[![Merma, a gaunt miner in a brass helmet, peering out from behind a broken floorboard](assets/merma-anime.jpg)](https://github.com/Alfonso-wav/games)
 
-A 3D, third-person minesweeper. You are Tento, a mole with a limp who pays off his debt by clearing the
-mined basement floor of a betting house with a stick. It is still in development; the images come from a
-ray-traced walk through the house.
+A 3D, third-person minesweeper, still in development. You are Tento, a mole with a limp who pays off his
+debt by clearing the mined basement floor of a betting house with a stick.
 
-[![Tento appears at the door of the house](assets/cuarto-de-abajo-puerta.jpg)](https://github.com/Alfonso-wav/games)
+The image is from an anime short set in the same story, made with generative AI on my own PC. This is Merma,
+a man ten centimetres tall who lives under the floorboards and is about to run into Tento.
 
-[Code, art and design](https://github.com/Alfonso-wav/games) · Godot 4.8, Blender, GIMP
+[Code, art and design](https://github.com/Alfonso-wav/games) · Godot 4.8, Blender, GIMP, ComfyUI
 
 ## Periégesis: Greek myth, place by place
 
