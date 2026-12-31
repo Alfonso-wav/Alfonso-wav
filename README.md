@@ -21,15 +21,16 @@ JavaScript a tus páginas y la geolocalización se hace en tu propio disco.
 
 ### La versión que uso en datardos.com
 
-[![Pestaña de marketing: sesiones por producto, embudo y canales](assets/panel-marketing.png)](assets/panel-marketing.png)
+[![El viaje del dato: de las fuentes a la web, pasando por cada servidor](assets/panel-viaje-del-dato.png)](assets/panel-viaje-del-dato.png)
 
-Las capturas son de mi instalación, con tráfico real. Ha crecido a partir del mismo panel y tiene tres
-partes que todavía no están en el repositorio público:
+Las capturas son de mi instalación, con datos reales. Ha crecido a partir del mismo panel y tiene partes
+que todavía no están en el repositorio público:
 
-- **Marketing**: embudos, canales, recorridos y retención, con una baliza propia en las páginas.
-- **Servidores**: el estado de cada máquina y un esquema que se ilumina con lo que hace cada pieza en el
-  último minuto. Avisa si aparece o desaparece algo que no estaba previsto.
+- **El viaje del dato**: por dónde pasa cada dato, desde la fuente hasta quien lo mira. Cada caja se
+  ilumina según lo que ha hecho en el último minuto.
+- **Servidores**: CPU, memoria, disco, contenedores, tareas programadas y copias de seguridad de cada máquina.
 - **Fuentes**: qué ingestas de datos van bien y cuáles han fallado.
+- **Marketing**: embudos, canales y recorridos, con una baliza propia en las páginas.
 
 ## Mapardo: datos públicos de todo el mundo en un mapa
 
