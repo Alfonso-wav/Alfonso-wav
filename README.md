@@ -62,51 +62,17 @@ a man ten centimetres tall who lives under the floorboards and is about to run i
 
 [Code, art and design](https://github.com/Alfonso-wav/games) · Godot 4.8, Blender, GIMP, ComfyUI
 
-## Periégesis: Greek myth, place by place
-
-[![Periégesis map at the generation of the Trojan War](assets/greek_myth_map.png)](https://alfonso-wav.github.io/greek_myth_map/)
-
-~9,000 entities and ~32,000 relationships from Greek mythology in SQLite, built from open academic
-datasets (MANTO, Pleiades, ToposText). Every claim carries its citation, linked to Perseus, and when two
-sources place the same event in different locations, both are kept. The website moves the map generation by
-generation: at +2, the Trojan War stands on its own.
-
-[![Periégesis relationship view centred on Heracles](assets/greek_myth_relaciones.png)](https://alfonso-wav.github.io/greek_myth_map/#v=red)
-
-The relationship view puts one figure in the centre, surrounded by everyone the sources connect them to:
-parents, partners, offspring, victims. Each line sums up how many sources support it, and the ones in red
-are those where sources disagree about who the father was or who killed whom.
-
-[Open the map](https://alfonso-wav.github.io/greek_myth_map/) · [See the relationships](https://alfonso-wav.github.io/greek_myth_map/#v=red) · [Code](https://github.com/Alfonso-wav/greek_myth_map) · Python, SQLite, Leaflet
-
-## Learning apps
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-[![Ruso diario](assets/ruso-diario.png)](https://alfonso-wav.github.io/ruso-diario/)
-
-**[Ruso diario](https://alfonso-wav.github.io/ruso-diario/)** (Daily Russian) — Learn to read Russian in
-10 minutes a day: alphabet, sessions with exercises, Cyrillic keyboard and spaced repetition with FSRS.
-
-</td>
-<td width="50%" valign="top">
-
-[![Aprender a dibujar](assets/aprender-a-dibujar.png)](https://alfonso-wav.github.io/aprender-a-dibujar/)
-
-**[Aprender a dibujar](https://alfonso-wav.github.io/aprender-a-dibujar/)** (Learn to Draw) — 29 lessons
-for a tablet and stylus, from the first line to drawing heads with the Loomis method. Works offline.
-
-</td>
-</tr>
-</table>
-
-And [Ganchillo desde cero](https://alfonso-wav.github.io/croche/) (Crochet from Scratch): 16 lessons from
-the chain stitch to amigurumi, with a row counter and a swamp theme.
-
 ## More projects
 
+- **[Periégesis](https://alfonso-wav.github.io/greek_myth_map/)** — Greek myth, place by place: ~9,000 entities
+  and ~32,000 relationships on a map, each claim linked to its ancient source. Python, SQLite, Leaflet.
+  [Code](https://github.com/Alfonso-wav/greek_myth_map).
+- **[Ruso diario](https://alfonso-wav.github.io/ruso-diario/)** (Daily Russian) — Learn to read Russian in 10
+  minutes a day, with exercises, a Cyrillic keyboard and spaced repetition.
+- **[Aprender a dibujar](https://alfonso-wav.github.io/aprender-a-dibujar/)** (Learn to Draw) — 29 drawing
+  lessons for a tablet and stylus, from the first line to heads with the Loomis method. Works offline.
+- **[Ganchillo desde cero](https://alfonso-wav.github.io/croche/)** (Crochet from Scratch) — 16 lessons from the
+  chain stitch to amigurumi, with a row counter.
 - **[Gears](https://alfonso-wav.github.io/gears/)** — A computer taken apart piece by piece in 3D, from the
   case down to the silicon crystal. [Code](https://github.com/Alfonso-wav/gears).
 - **[Megatabla 29N](https://alfonso-wav.github.io/megatabla-29n/)** — What each Spanish party proposes for the
