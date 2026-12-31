@@ -1,85 +1,85 @@
 # Alfonso Massaguer
 
-Datero en Madrid. Saco datos de donde estén (APIs, webs, registros de un servidor, datasets
-académicos), los meto en una base de datos y les pongo encima una interfaz que se entienda. A ratos,
-también hago un videojuego.
+Data person in Madrid. I get data from wherever it lives (APIs, websites, server logs, academic
+datasets), put it in a database and build an interface on top that people can understand. Now and then
+I also make a video game.
 
-## Panel de tráfico: quién entra en tu web, según tu propio servidor
+## Traffic panel: who visits your website, according to your own server
 
-[![Panel de tráfico con un mes de visitantes de datardos.com en un mapamundi](assets/panel-trafico-30d.png)](https://github.com/Alfonso-wav/panel-trafico)
+[![Traffic panel showing a month of datardos.com visitors on a world map](assets/panel-trafico-30d.png)](https://github.com/Alfonso-wav/panel-trafico)
 
-Un panel en tiempo real que lee los registros que tu servidor ya escribe (Caddy, nginx o Apache). No añade
-JavaScript a tus páginas y la geolocalización se hace en tu propio disco.
+A real-time panel that reads the logs your server already writes (Caddy, nginx or Apache). It adds no
+JavaScript to your pages, and geolocation runs on your own disk.
 
-- Visitantes, sesiones, rutas, países y operadores, con un mapamundi en vivo.
-- Separa personas, bots y escáneres. Si alguien pide rutas trampa como `.env` o `wp-login.php`, puede
-  acabar en una lista negra y recibir un 403.
-- CPU, memoria, disco y red de la máquina.
-- Una sola dependencia, un contenedor de unos 60 MB y sin base de datos.
+- Visitors, sessions, paths, countries and network operators, with a live world map.
+- Tells people, bots and scanners apart. Anyone requesting trap paths such as `.env` or `wp-login.php` can
+  end up on a blocklist and get a 403.
+- CPU, memory, disk and network usage of the machine.
+- A single dependency, a container of about 60 MB and no database.
 
-[Código e instalación](https://github.com/Alfonso-wav/panel-trafico) · Python, JavaScript, Docker · MIT
+[Code and setup](https://github.com/Alfonso-wav/panel-trafico) · Python, JavaScript, Docker · MIT
 
-### La versión que uso en datardos.com
+### The version I run on datardos.com
 
-[![El viaje del dato: de las fuentes a la web, pasando por cada servidor](assets/panel-viaje-del-dato.png)](assets/panel-viaje-del-dato.png)
+[![The data journey: from the sources to the website, through each server](assets/panel-viaje-del-dato.png)](assets/panel-viaje-del-dato.png)
 
-Las capturas son de mi instalación, con datos reales. Ha crecido a partir del mismo panel y tiene partes
-que todavía no están en el repositorio público:
+The screenshots come from my own installation, with real data. It grew out of the same panel and has parts
+that are not in the public repository yet:
 
-- **El viaje del dato**: por dónde pasa cada dato, desde la fuente hasta quien lo mira. Cada caja se
-  ilumina según lo que ha hecho en el último minuto.
-- **Servidores**: CPU, memoria, disco, contenedores, tareas programadas y copias de seguridad de cada máquina.
-- **Fuentes**: qué ingestas de datos van bien y cuáles han fallado.
-- **Marketing**: embudos, canales y recorridos, con una baliza propia en las páginas.
+- **The data journey**: the path each piece of data takes, from its source to whoever looks at it. Each box
+  lights up according to what it did in the last minute.
+- **Servers**: CPU, memory, disk, containers, scheduled tasks and backups for each machine.
+- **Sources**: which data ingestion jobs are running well and which have failed.
+- **Marketing**: funnels, channels and user paths, using my own beacon on the pages.
 
-## Mapardo: datos públicos de todo el mundo en un mapa
+## Mapardo: public data from all over the world on one map
 
-[![Densidad de población por municipios, en ámbar, mezclada con el satélite en el globo de Mapardo](assets/mapardo-ambar.jpg)](https://datardos.com/mapa/)
+[![Population density by municipality, in amber, blended with satellite imagery on the Mapardo globe](assets/mapardo-ambar.jpg)](https://datardos.com/mapa/)
 
-130 fuentes que nacen separadas, cada una con su formato y sus códigos, cruzadas por territorio y fecha:
-población, renta, paro, vivienda, elecciones, clima, calidad del aire, tráfico, precios… Un globo con 234
-países y territorios y más de 170.000 municipios, y en España, hasta la sección censal.
+130 sources that start out separate, each with its own format and codes, joined by territory and date:
+population, income, unemployment, housing, elections, climate, air quality, traffic, prices… A globe with
+234 countries and territories and more than 170,000 municipalities and, in Spain, detail down to the
+census tract.
 
-- **Fondo**: satélite, relieve, ríos, lagos y montañas de todo el mundo. En varios países, al acercarse,
-  se ven las calles. Las fronteras se pueden quitar.
-- **Teletexto**: titulares redactados con plantillas a partir de los propios datos, cada uno con su lugar.
-  Se renueva cada día.
-- **[Laboratorio](https://datardos.com/laboratorio/)**: qué medidas se mueven juntas y cuánto puede ser
-  casualidad.
+- **Background**: satellite imagery, terrain, rivers, lakes and mountains for the whole world. In several
+  countries you can zoom in to street level. Borders can be turned off.
+- **Teletext**: headlines written from the data itself using templates, each tagged with its location.
+  Updated daily.
+- **[Lab](https://datardos.com/laboratorio/)**: which measures move together, and how much of that could be
+  chance.
 
-[Abrir el mapa](https://datardos.com/mapa/) · [Código y fuentes](https://github.com/Alfonso-wav/mapardo-abierto) · Python, PostgreSQL, ClickHouse, Prefect, WebGL
+[Open the map](https://datardos.com/mapa/) · [Code and sources](https://github.com/Alfonso-wav/mapardo-abierto) · Python, PostgreSQL, ClickHouse, Prefect, WebGL
 
-## El Cuarto de Abajo: un buscaminas a oscuras
+## El Cuarto de Abajo (The Room Below): minesweeper in the dark
 
-[![Tento, un topo cojo, en el estudio de la casa a la luz de una lámpara](assets/cuarto-de-abajo.jpg)](https://github.com/Alfonso-wav/games)
+[![Tento, a mole with a limp, in the study of the house by lamplight](assets/cuarto-de-abajo.jpg)](https://github.com/Alfonso-wav/games)
 
-Buscaminas en 3D y en tercera persona. Eres Tento, un topo cojo que paga su deuda despejando a golpe de
-vara el suelo minado del sótano de una casa de apuestas. Está en desarrollo; las imágenes son de un paseo
-por la casa renderizado con trazado de rayos.
+A 3D, third-person minesweeper. You are Tento, a mole with a limp who pays off his debt by clearing the
+mined basement floor of a betting house with a stick. It is still in development; the images come from a
+ray-traced walk through the house.
 
-[![Tento aparece en la puerta de la casa](assets/cuarto-de-abajo-puerta.jpg)](https://github.com/Alfonso-wav/games)
+[![Tento appears at the door of the house](assets/cuarto-de-abajo-puerta.jpg)](https://github.com/Alfonso-wav/games)
 
-[Código, arte y diseño](https://github.com/Alfonso-wav/games) · Godot 4.8, Blender, GIMP
+[Code, art and design](https://github.com/Alfonso-wav/games) · Godot 4.8, Blender, GIMP
 
-## Periégesis: el mito griego, lugar por lugar
+## Periégesis: Greek myth, place by place
 
-[![Mapa de Periégesis en la generación de la Guerra de Troya](assets/greek_myth_map.png)](https://alfonso-wav.github.io/greek_myth_map/)
+[![Periégesis map at the generation of the Trojan War](assets/greek_myth_map.png)](https://alfonso-wav.github.io/greek_myth_map/)
 
-~9.000 entidades y ~32.000 relaciones de la mitología griega en SQLite, construidas a partir de
-datasets académicos abiertos (MANTO, Pleiades, ToposText). Cada afirmación lleva su cita enlazada a
-Perseus, y cuando dos fuentes sitúan el mismo hecho en sitios distintos se guardan las dos. La web
-mueve el mapa generación a generación: en la +2 queda aislada la guerra de Troya.
+~9,000 entities and ~32,000 relationships from Greek mythology in SQLite, built from open academic
+datasets (MANTO, Pleiades, ToposText). Every claim carries its citation, linked to Perseus, and when two
+sources place the same event in different locations, both are kept. The website moves the map generation by
+generation: at +2, the Trojan War stands on its own.
 
-[![Vista de relaciones de Periégesis centrada en Heracles](assets/greek_myth_relaciones.png)](https://alfonso-wav.github.io/greek_myth_map/#v=red)
+[![Periégesis relationship view centred on Heracles](assets/greek_myth_relaciones.png)](https://alfonso-wav.github.io/greek_myth_map/#v=red)
 
-La vista de relaciones pone una figura en el centro y la rodea de todas aquellas con las que la
-relacionan las fuentes: progenitores, parejas, descendencia, víctimas. Cada línea resume cuántas
-fuentes lo afirman, y en rojo van las que se contradicen sobre quién es el padre o quién mató a
-quién.
+The relationship view puts one figure in the centre, surrounded by everyone the sources connect them to:
+parents, partners, offspring, victims. Each line sums up how many sources support it, and the ones in red
+are those where sources disagree about who the father was or who killed whom.
 
-[Abrir el mapa](https://alfonso-wav.github.io/greek_myth_map/) · [Ver las relaciones](https://alfonso-wav.github.io/greek_myth_map/#v=red) · [Código](https://github.com/Alfonso-wav/greek_myth_map) · Python, SQLite, Leaflet
+[Open the map](https://alfonso-wav.github.io/greek_myth_map/) · [See the relationships](https://alfonso-wav.github.io/greek_myth_map/#v=red) · [Code](https://github.com/Alfonso-wav/greek_myth_map) · Python, SQLite, Leaflet
 
-## Apps para aprender
+## Learning apps
 
 <table>
 <tr>
@@ -87,49 +87,51 @@ quién.
 
 [![Ruso diario](assets/ruso-diario.png)](https://alfonso-wav.github.io/ruso-diario/)
 
-**[Ruso diario](https://alfonso-wav.github.io/ruso-diario/)** — Leer ruso en 10 minutos al día:
-alfabeto, sesiones con ejercicios, teclado cirílico y repaso espaciado con FSRS.
+**[Ruso diario](https://alfonso-wav.github.io/ruso-diario/)** (Daily Russian) — Learn to read Russian in
+10 minutes a day: alphabet, sessions with exercises, Cyrillic keyboard and spaced repetition with FSRS.
 
 </td>
 <td width="50%" valign="top">
 
 [![Aprender a dibujar](assets/aprender-a-dibujar.png)](https://alfonso-wav.github.io/aprender-a-dibujar/)
 
-**[Aprender a dibujar](https://alfonso-wav.github.io/aprender-a-dibujar/)** — 29 lecciones para
-tablet con lápiz, de la primera línea a la cabeza con el método Loomis. Funciona sin conexión.
+**[Aprender a dibujar](https://alfonso-wav.github.io/aprender-a-dibujar/)** (Learn to Draw) — 29 lessons
+for a tablet and stylus, from the first line to drawing heads with the Loomis method. Works offline.
 
 </td>
 </tr>
 </table>
 
-Y [Ganchillo desde cero](https://alfonso-wav.github.io/croche/): 16 lecciones de la cadeneta al
-amigurumi, con contador de filas y un tema pantano.
+And [Ganchillo desde cero](https://alfonso-wav.github.io/croche/) (Crochet from Scratch): 16 lessons from
+the chain stitch to amigurumi, with a row counter and a swamp theme.
 
-## Más proyectos
+## More projects
 
-- **[Gears](https://alfonso-wav.github.io/gears/)** — Un ordenador desmontado pieza a pieza en 3D, desde
-  la caja hasta el cristal de silicio. [Código](https://github.com/Alfonso-wav/gears).
-- **[Megatabla 29N](https://alfonso-wav.github.io/megatabla-29n/)** — Qué propone cada partido, materia por
-  materia, con enlace a la página del programa oficial. [Código](https://github.com/Alfonso-wav/megatabla-29n).
-- **[Cryptopo](https://github.com/Alfonso-wav/newchord)** — Voz, cámara y pantalla compartida entre
-  navegadores, P2P y con cifrado de extremo a extremo. Go y WebRTC.
-- **[k0ver](https://github.com/Alfonso-wav/k0ver)** — Cliente de escritorio para YouTube Music con
-  visualizador. Electron.
-- **[Compra](https://github.com/Alfonso-wav/compra)** — Menú semanal, lista de la compra y despensa, con
-  una extensión que llena el carro de Mercadona.
-- **[Otis](https://github.com/Alfonso-wav/otis)** — Pokédex, constructor de equipos y simulador de
-  combates con cálculo de daño real. Go + TypeScript, escritorio y Android.
-- **[Audio visualizer](https://github.com/Alfonso-wav/audio_viz2)** — Visualizadores de audio a
-  partir de un enlace de YouTube, con vista previa en vivo y exportación a MP4. FastAPI, Celery, React, p5.js.
-- **[Web scraper + SQL dashboard](https://github.com/Alfonso-wav/web-scraper-sql-dashboard)** —
-  Scraping de Amazon y El Corte Inglés con Playwright, PostgreSQL y un dashboard con editor SQL.
-- **[Mental health Spain](https://github.com/linama2593/mental_health_spain)** — Riesgo de
-  depresión y ansiedad a partir de la Encuesta Nacional de Salud. En equipo.
+- **[Gears](https://alfonso-wav.github.io/gears/)** — A computer taken apart piece by piece in 3D, from the
+  case down to the silicon crystal. [Code](https://github.com/Alfonso-wav/gears).
+- **[Megatabla 29N](https://alfonso-wav.github.io/megatabla-29n/)** — What each Spanish party proposes for the
+  29 November election, topic by topic, with links to the page in its official manifesto.
+  [Code](https://github.com/Alfonso-wav/megatabla-29n).
+- **[Cryptopo](https://github.com/Alfonso-wav/newchord)** — Voice, video and screen sharing between
+  browsers, P2P and end-to-end encrypted. Go and WebRTC.
+- **[k0ver](https://github.com/Alfonso-wav/k0ver)** — Desktop client for YouTube Music with a visualizer.
+  Electron.
+- **[Compra](https://github.com/Alfonso-wav/compra)** — Weekly menu, shopping list and pantry, with a browser
+  extension that fills your cart at Mercadona, a Spanish supermarket.
+- **[Otis](https://github.com/Alfonso-wav/otis)** — Pokédex, team builder and battle simulator with real
+  damage calculation. Go + TypeScript, desktop and Android.
+- **[Audio visualizer](https://github.com/Alfonso-wav/audio_viz2)** — Audio visualizers from a YouTube link,
+  with live preview and MP4 export. FastAPI, Celery, React, p5.js.
+- **[Web scraper + SQL dashboard](https://github.com/Alfonso-wav/web-scraper-sql-dashboard)** — Scraping
+  Amazon and El Corte Inglés with Playwright, PostgreSQL and a dashboard with a SQL editor.
+- **[Mental health Spain](https://github.com/linama2593/mental_health_spain)** — Depression and anxiety risk
+  based on Spain's National Health Survey. Team project.
 
-## Con qué trabajo
+## What I work with
 
 Python, SQL (PostgreSQL, ClickHouse, SQLite), Prefect, Docker, pandas, scikit-learn, Playwright, Go,
-TypeScript y JavaScript sin framework cuando basta. Godot y Blender para el juego. Me tiran el audio, los videojuegos y los datos medioambientales: si tienes
-un proyecto donde los datos se cruzan con alguno de esos mundos, escríbeme.
+TypeScript, and plain JavaScript when no framework is needed. Godot and Blender for the game. I'm drawn to
+audio, video games and environmental data: if you have a project where data meets any of those worlds, get
+in touch.
 
 [LinkedIn](https://www.linkedin.com/in/alfonso-massaguer) · [X @alfonso_wav](https://x.com/alfonso_wav) · 🐊
